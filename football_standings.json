@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-11-30T12:54:31.416313+00:00",
+    "generated_at": "2026-12-01T20:22:45.664810+00:00",
     "source": "football-data.org",
     "competition_name": "Primera Division",
     "competition_area": null,
@@ -146,6 +146,20 @@
         },
         {
             "position": 11,
+            "team_id": 80,
+            "team_name": "RCD Espanyol de Barcelona",
+            "team_crest": "https://crests.football-data.org/80.png",
+            "played_games": 14,
+            "won": 4,
+            "draw": 4,
+            "lost": 6,
+            "points": 16,
+            "goals_for": 14,
+            "goals_against": 14,
+            "goal_difference": 0
+        },
+        {
+            "position": 12,
             "team_id": 79,
             "team_name": "CA Osasuna",
             "team_crest": "https://crests.football-data.org/79.png",
@@ -157,20 +171,6 @@
             "goals_for": 14,
             "goals_against": 24,
             "goal_difference": -10
-        },
-        {
-            "position": 12,
-            "team_id": 80,
-            "team_name": "RCD Espanyol de Barcelona",
-            "team_crest": "https://crests.football-data.org/80.png",
-            "played_games": 13,
-            "won": 4,
-            "draw": 3,
-            "lost": 6,
-            "points": 15,
-            "goals_for": 14,
-            "goals_against": 14,
-            "goal_difference": 0
         },
         {
             "position": 13,
@@ -230,6 +230,20 @@
         },
         {
             "position": 17,
+            "team_id": 82,
+            "team_name": "Getafe CF",
+            "team_crest": "https://crests.football-data.org/82.png",
+            "played_games": 14,
+            "won": 3,
+            "draw": 4,
+            "lost": 7,
+            "points": 13,
+            "goals_for": 8,
+            "goals_against": 21,
+            "goal_difference": -13
+        },
+        {
+            "position": 18,
             "team_id": 88,
             "team_name": "Levante UD",
             "team_crest": "https://crests.football-data.org/88.png",
@@ -241,20 +255,6 @@
             "goals_for": 18,
             "goals_against": 25,
             "goal_difference": -7
-        },
-        {
-            "position": 18,
-            "team_id": 82,
-            "team_name": "Getafe CF",
-            "team_crest": "https://crests.football-data.org/82.png",
-            "played_games": 13,
-            "won": 3,
-            "draw": 3,
-            "lost": 7,
-            "points": 12,
-            "goals_for": 8,
-            "goals_against": 21,
-            "goal_difference": -13
         },
         {
             "position": 19,
