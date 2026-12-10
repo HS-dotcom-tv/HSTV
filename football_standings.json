@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-09T15:54:53.727282+00:00",
+    "generated_at": "2026-12-10T17:40:59.070484+00:00",
     "source": "football-data.org",
     "competition_name": "Primera Division",
     "competition_area": null,
@@ -76,6 +76,20 @@
         },
         {
             "position": 6,
+            "team_id": 77,
+            "team_name": "Athletic Club",
+            "team_crest": "https://crests.football-data.org/77.png",
+            "played_games": 15,
+            "won": 6,
+            "draw": 5,
+            "lost": 4,
+            "points": 23,
+            "goals_for": 25,
+            "goals_against": 16,
+            "goal_difference": 9
+        },
+        {
+            "position": 7,
             "team_id": 92,
             "team_name": "Real Sociedad de Fútbol",
             "team_crest": "https://crests.football-data.org/92.png",
@@ -89,7 +103,7 @@
             "goal_difference": -8
         },
         {
-            "position": 7,
+            "position": 8,
             "team_id": 94,
             "team_name": "Villarreal CF",
             "team_crest": "https://crests.football-data.org/94.png",
@@ -100,20 +114,6 @@
             "points": 21,
             "goals_for": 24,
             "goals_against": 20,
-            "goal_difference": 4
-        },
-        {
-            "position": 8,
-            "team_id": 77,
-            "team_name": "Athletic Club",
-            "team_crest": "https://crests.football-data.org/77.png",
-            "played_games": 14,
-            "won": 5,
-            "draw": 5,
-            "lost": 4,
-            "points": 20,
-            "goals_for": 20,
-            "goals_against": 16,
             "goal_difference": 4
         },
         {
@@ -177,14 +177,14 @@
             "team_id": 87,
             "team_name": "Rayo Vallecano de Madrid",
             "team_crest": "https://crests.football-data.org/87.png",
-            "played_games": 14,
+            "played_games": 15,
             "won": 5,
             "draw": 3,
-            "lost": 6,
+            "lost": 7,
             "points": 18,
             "goals_for": 18,
-            "goals_against": 23,
-            "goal_difference": -5
+            "goals_against": 28,
+            "goal_difference": -10
         },
         {
             "position": 14,
