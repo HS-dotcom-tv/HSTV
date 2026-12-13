@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-12T17:42:16.037179+00:00",
+    "generated_at": "2026-12-13T16:59:21.015584+00:00",
     "source": "football-data.org",
     "competition_name": "Primera Division",
     "competition_area": null,
@@ -10,13 +10,13 @@
             "team_name": "FC Barcelona",
             "team_crest": "https://crests.football-data.org/81.png",
             "played_games": 17,
-            "won": 15,
-            "draw": 1,
+            "won": 16,
+            "draw": 0,
             "lost": 1,
-            "points": 46,
-            "goals_for": 62,
+            "points": 48,
+            "goals_for": 68,
             "goals_against": 18,
-            "goal_difference": 44
+            "goal_difference": 50
         },
         {
             "position": 2,
@@ -37,13 +37,13 @@
             "team_id": 78,
             "team_name": "Club Atlético de Madrid",
             "team_crest": "https://crests.football-data.org/78.png",
-            "played_games": 16,
+            "played_games": 17,
             "won": 11,
-            "draw": 1,
+            "draw": 2,
             "lost": 4,
-            "points": 34,
-            "goals_for": 35,
-            "goals_against": 20,
+            "points": 35,
+            "goals_for": 37,
+            "goals_against": 22,
             "goal_difference": 15
         },
         {
@@ -51,13 +51,13 @@
             "team_id": 90,
             "team_name": "Real Betis Balompié",
             "team_crest": "https://crests.football-data.org/90.png",
-            "played_games": 15,
+            "played_games": 16,
             "won": 9,
-            "draw": 3,
+            "draw": 4,
             "lost": 3,
-            "points": 30,
-            "goals_for": 27,
-            "goals_against": 22,
+            "points": 31,
+            "goals_for": 28,
+            "goals_against": 23,
             "goal_difference": 5
         },
         {
@@ -93,14 +93,14 @@
             "team_id": 77,
             "team_name": "Athletic Club",
             "team_crest": "https://crests.football-data.org/77.png",
-            "played_games": 15,
+            "played_games": 16,
             "won": 6,
             "draw": 5,
-            "lost": 4,
+            "lost": 5,
             "points": 23,
             "goals_for": 25,
-            "goals_against": 16,
-            "goal_difference": 9
+            "goals_against": 17,
+            "goal_difference": 8
         },
         {
             "position": 8,
@@ -132,20 +132,34 @@
         },
         {
             "position": 10,
-            "team_id": 5335,
-            "team_name": "Real Racing Club de Santander",
-            "team_crest": "https://crests.football-data.org/5335.png",
-            "played_games": 15,
-            "won": 6,
-            "draw": 2,
-            "lost": 7,
-            "points": 20,
-            "goals_for": 24,
-            "goals_against": 35,
-            "goal_difference": -11
+            "team_id": 560,
+            "team_name": "RC Deportivo La Coruña",
+            "team_crest": "https://crests.football-data.org/560.png",
+            "played_games": 16,
+            "won": 5,
+            "draw": 6,
+            "lost": 5,
+            "points": 21,
+            "goals_for": 20,
+            "goals_against": 23,
+            "goal_difference": -3
         },
         {
             "position": 11,
+            "team_id": 5335,
+            "team_name": "Real Racing Club de Santander",
+            "team_crest": "https://crests.football-data.org/5335.png",
+            "played_games": 16,
+            "won": 6,
+            "draw": 3,
+            "lost": 7,
+            "points": 21,
+            "goals_for": 25,
+            "goals_against": 36,
+            "goal_difference": -11
+        },
+        {
+            "position": 12,
             "team_id": 79,
             "team_name": "CA Osasuna",
             "team_crest": "https://crests.football-data.org/79.png",
@@ -157,20 +171,6 @@
             "goals_for": 16,
             "goals_against": 24,
             "goal_difference": -8
-        },
-        {
-            "position": 12,
-            "team_id": 560,
-            "team_name": "RC Deportivo La Coruña",
-            "team_crest": "https://crests.football-data.org/560.png",
-            "played_games": 15,
-            "won": 4,
-            "draw": 6,
-            "lost": 5,
-            "points": 18,
-            "goals_for": 19,
-            "goals_against": 23,
-            "goal_difference": -4
         },
         {
             "position": 13,
@@ -205,13 +205,13 @@
             "team_id": 95,
             "team_name": "Valencia CF",
             "team_crest": "https://crests.football-data.org/95.png",
-            "played_games": 15,
+            "played_games": 16,
             "won": 4,
-            "draw": 4,
+            "draw": 5,
             "lost": 7,
-            "points": 16,
-            "goals_for": 13,
-            "goals_against": 21,
+            "points": 17,
+            "goals_for": 15,
+            "goals_against": 23,
             "goal_difference": -8
         },
         {
@@ -277,12 +277,12 @@
             "team_crest": "https://crests.football-data.org/84.png",
             "played_games": 16,
             "won": 0,
-            "draw": 6,
-            "lost": 10,
-            "points": 6,
+            "draw": 5,
+            "lost": 11,
+            "points": 5,
             "goals_for": 13,
-            "goals_against": 34,
-            "goal_difference": -21
+            "goals_against": 40,
+            "goal_difference": -27
         }
     ]
 }
